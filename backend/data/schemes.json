@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Post Matric Scholarship for OBC Students",
+    "description": "Supports OBC students from low-income families with tuition and maintenance assistance for post-secondary education.",
+    "eligibility": {
+      "max_income": 250000,
+      "category": ["OBC"],
+      "occupation": ["Student"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "National Means-cum-Merit Scholarship",
+    "description": "Provides scholarship support to meritorious school students from economically weaker families to reduce dropouts.",
+    "eligibility": {
+      "max_income": 350000,
+      "category": ["Any"],
+      "occupation": ["Student"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "Pradhan Mantri Kisan Samman Nidhi",
+    "description": "Income support scheme for small and marginal farmers to meet agricultural and household expenses.",
+    "eligibility": {
+      "max_income": 500000,
+      "category": ["Any"],
+      "occupation": ["Farmer"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "KALIA Assistance for Cultivators",
+    "description": "Odisha-focused farmer assistance program for cultivators, landless agricultural households, and vulnerable farmers.",
+    "eligibility": {
+      "max_income": 300000,
+      "category": ["Any"],
+      "occupation": ["Farmer"],
+      "state": ["Odisha"]
+    }
+  },
+  {
+    "name": "Rythu Bandhu",
+    "description": "Telangana farm investment support scheme that helps farmers with seasonal agricultural input costs.",
+    "eligibility": {
+      "max_income": 500000,
+      "category": ["Any"],
+      "occupation": ["Farmer"],
+      "state": ["Telangana"]
+    }
+  },
+  {
+    "name": "YSR Cheyutha",
+    "description": "Andhra Pradesh income-support program for eligible women from disadvantaged communities who run or want to grow livelihoods.",
+    "eligibility": {
+      "max_income": 250000,
+      "category": ["SC", "ST", "OBC", "Minority"],
+      "occupation": ["Woman", "Entrepreneur", "Self-employed"],
+      "state": ["Andhra Pradesh"]
+    }
+  },
+  {
+    "name": "Mukhyamantri Mahila Udyamita Yojana",
+    "description": "Supports women entrepreneurs with financial assistance and enterprise development opportunities.",
+    "eligibility": {
+      "max_income": 600000,
+      "category": ["Any"],
+      "occupation": ["Entrepreneur", "Woman", "Self-employed"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "PMEGP",
+    "description": "Prime Minister's Employment Generation Programme helps new micro-enterprises and self-employment ventures with subsidy support.",
+    "eligibility": {
+      "max_income": 800000,
+      "category": ["Any"],
+      "occupation": ["Entrepreneur", "Self-employed", "Artisan", "Unemployed"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "Stand Up India",
+    "description": "Supports entrepreneurship for women and SC/ST founders through bank-linked enterprise finance.",
+    "eligibility": {
+      "max_income": 1000000,
+      "category": ["Any"],
+      "occupation": ["Entrepreneur", "Woman", "Self-employed"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "Chief Minister Self Employment Scheme Telangana",
+    "description": "State support in Telangana for low-income self-employment applicants starting income-generating activities.",
+    "eligibility": {
+      "max_income": 400000,
+      "category": ["SC", "ST", "OBC", "Minority", "EWS"],
+      "occupation": ["Self-employed", "Entrepreneur", "Unemployed"],
+      "state": ["Telangana"]
+    }
+  },
+  {
+    "name": "Vishwakarma Shram Samman Yojana",
+    "description": "Uttar Pradesh assistance for traditional artisans through toolkits, training, and livelihood support.",
+    "eligibility": {
+      "max_income": 300000,
+      "category": ["Any"],
+      "occupation": ["Artisan", "Self-employed"],
+      "state": ["Uttar Pradesh"]
+    }
+  },
+  {
+    "name": "Krishak Bandhu",
+    "description": "West Bengal farmer welfare scheme with support for cultivators and family assistance coverage.",
+    "eligibility": {
+      "max_income": 500000,
+      "category": ["Any"],
+      "occupation": ["Farmer"],
+      "state": ["West Bengal"]
+    }
+  },
+  {
+    "name": "Ladli Behna Yojana",
+    "description": "Madhya Pradesh support scheme for eligible low-income women to strengthen household financial stability.",
+    "eligibility": {
+      "max_income": 300000,
+      "category": ["Any"],
+      "occupation": ["Woman", "Widow", "Self-employed"],
+      "state": ["Madhya Pradesh"]
+    }
+  },
+  {
+    "name": "Indira Gandhi National Widow Pension Scheme",
+    "description": "Provides pension support to widows from low-income households through social assistance channels.",
+    "eligibility": {
+      "max_income": 200000,
+      "category": ["Any"],
+      "occupation": ["Widow"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "Indira Gandhi National Old Age Pension Scheme",
+    "description": "Offers pension support to senior citizens from low-income households under national social assistance.",
+    "eligibility": {
+      "max_income": 200000,
+      "category": ["Any"],
+      "occupation": ["Senior Citizen"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "National Handicapped Finance and Development Support",
+    "description": "Supports persons with disabilities through self-employment finance and livelihood assistance.",
+    "eligibility": {
+      "max_income": 500000,
+      "category": ["Any"],
+      "occupation": ["Person with Disability", "Self-employed", "Entrepreneur"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "EBC Pre-Matric Scholarship",
+    "description": "Scholarship support for students from economically backward families pursuing school education.",
+    "eligibility": {
+      "max_income": 100000,
+      "category": ["General", "EWS"],
+      "occupation": ["Student"],
+      "state": ["All"]
+    }
+  },
+  {
+    "name": "Kalaignar Magalir Urimai Thogai",
+    "description": "Tamil Nadu direct support scheme for eligible women heads of household with limited income.",
+    "eligibility": {
+      "max_income": 250000,
+      "category": ["Any"],
+      "occupation": ["Woman", "Widow", "Self-employed"],
+      "state": ["Tamil Nadu"]
+    }
+  }
+]

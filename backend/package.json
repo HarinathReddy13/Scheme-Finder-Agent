@@ -1,0 +1,19 @@
+{
+  "name": "scheme-finder-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check routes/schemeRoutes.js && node --check controllers/schemeController.js && node --check services/agentService.js && node --check services/llmService.js && node --check services/embeddingService.js && node --check services/vectorStore.js && node --check services/schemeMatcher.js && node --check services/schemeRepository.js"
+  },
+  "dependencies": {
+    "@google/adk": "^1.0.0",
+    "@google/genai": "^1.29.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
